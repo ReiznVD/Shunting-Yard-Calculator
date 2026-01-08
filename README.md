@@ -216,7 +216,7 @@ math =                    |      output = [3 4 5 * + 2 -]       |      stack = [
 
 
 ## License
-This project is licensed under the MIT License - see the [View the License]() file for details
+This project is licensed under the MIT License - see the [View the License](https://github.com/ReiznVD/Shunting-Yard-Calculator/blob/main/LICENSE) file for details
 
 ## Author
 Created by [ReiznVD](https://github.com/ReiznVD)
